@@ -1,1 +1,1 @@
-URL: https://gestaohoteleiralusotur.com.br/
+URL: https://www.gestao.lusotur.com.br/
